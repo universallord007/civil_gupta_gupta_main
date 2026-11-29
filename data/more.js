@@ -1,0 +1,57 @@
+const Q=(q,options,ans,sol)=>({q,options,ans,sol});
+export const more={
+surveying:[
+Q("BM has RL 100.000 m. Back sight on BM = 1.250 m and fore sight on point P = 2.100 m. RL of P is:",["99.150 m","100.850 m","101.350 m","98.150 m"],0,"HI = 100.000 + 1.250 = 101.250 m.\nRL of P = HI - FS = 101.250 - 2.100 = 99.150 m."),
+Q("On a plan drawn to 1 cm = 20 m, a field measures 25 cm². Its ground area is:",["0.25 ha","1 ha","2.5 ha","10 ha"],1,"1 cm² = 20 x 20 = 400 m².\nArea = 25 x 400 = 10,000 m² = 1 ha."),
+Q("Magnetic bearing of a line is 80° and the declination is 3° W. The true bearing is:",["83°","80°","77°","87°"],2,"West declination: true bearing = magnetic bearing - 3° = 77°."),
+Q("The combined correction for curvature and refraction for a sight of 2 km is nearly:",["0.067 m","0.135 m","0.538 m","0.269 m"],3,"C = 0.0673 d² (d in km) = 0.0673 x 4 = 0.269 m."),
+Q("For a simple curve, R = 300 m and deflection angle = 30°. Tangent length is nearly:",["40.2 m","80.4 m","150.0 m","161.0 m"],1,"T = R tan(Δ/2) = 300 x tan 15° = 300 x 0.268 = 80.4 m."),
+Q("Using the 30 m arc definition, a curve of radius 573 m has a degree of curve of nearly:",["1°","2°","3°","6°"],2,"D = 1718.9 / R = 1718.9 / 573 = 3°."),
+Q("In tacheometry with horizontal sight, k = 100 and staff intercept = 1.8 m (additive constant ignored). Horizontal distance is:",["90 m","180 m","18 m","360 m"],1,"D = k s = 100 x 1.8 = 180 m."),
+Q("In a closed traverse, the error in latitude is 0.3 m and in departure is 0.4 m. The linear error of closure is:",["0.1 m","0.35 m","0.5 m","0.7 m"],2,"e = √(0.3² + 0.4²) = √0.25 = 0.5 m.")],
+"highway-traffic":[
+Q("Design speed is 80 km/h, e = 0.07 and f = 0.15. The minimum radius of a horizontal curve is nearly:",["229 m","300 m","171 m","458 m"],0,"R = V² / (127 (e + f)) = 6400 / (127 x 0.22) = 229 m."),
+Q("A summit curve joins grades of +4% and -4%. For SSD = 80 m (L > S), the length of curve by IRC is nearly:",["58 m","116 m","160 m","233 m"],1,"N = 0.08.\nL = N S² / 4.4 = 0.08 x 6400 / 4.4 = 116 m, which is greater than S."),
+Q("Speed is 54 km/h and the minimum spacing between vehicles is 30 m. The lane capacity is:",["900 veh/h","1200 veh/h","1800 veh/h","3600 veh/h"],2,"C = 1000 V / S = 1000 x 54 / 30 = 1800 veh/h."),
+Q("The penetration of bitumen is expressed in units of:",["0.1 mm","1 mm","10 mm","0.01 mm"],0,"Penetration is the depth in tenths of a millimetre reached by the standard needle (100 g, 5 s, 25°C)."),
+Q("The Los Angeles abrasion test on aggregate measures its:",["Crushing strength","Impact strength","Water absorption","Hardness"],3,"The LA abrasion value indicates the hardness (resistance to abrasion) of aggregate."),
+Q("Traffic density is 40 veh/km and flow is 1200 veh/h. The space mean speed is:",["20 km/h","30 km/h","40 km/h","48 km/h"],1,"q = k v, so v = q / k = 1200 / 40 = 30 km/h."),
+Q("The maximum superelevation recommended by IRC for plain and rolling terrain is:",["4%","5%","7%","10%"],2,"IRC limits superelevation to 7% for plain and rolling terrain not affected by snow."),
+Q("The ruling gradient in plain terrain as per IRC is:",["1 in 15","1 in 20","1 in 30","1 in 50"],2,"Ruling gradient = 3.3%, which is 1 in 30.")],
+"construction-management":[
+Q("In PERT, an activity has a = 4, m = 6 and b = 14 days. The expected duration is:",["6 days","7 days","8 days","9 days"],1,"te = (a + 4m + b) / 6 = (4 + 24 + 14) / 6 = 7 days."),
+Q("For the same activity (a = 4, b = 14), the variance of duration is nearly:",["1.67","2.78","1.00","10.0"],1,"σ = (b - a) / 6 = 10 / 6 = 1.67.\nVariance = σ² = 2.78."),
+Q("An activity has ES = 5, duration = 4, and its successor has earliest start 12. The free float is:",["3 days","4 days","5 days","7 days"],0,"EF = 5 + 4 = 9.\nFree float = ES(successor) - EF = 12 - 9 = 3 days."),
+Q("The critical path of a network is:",["The shortest path","The path with maximum float","The path with most activities","The longest path through the network"],3,"It is the longest path. It has zero total float and fixes the project duration."),
+Q("A dump truck of 8 m³ capacity has a cycle time of 24 min. With a 50-minute working hour, its output is nearly:",["16.7 m³/h","20 m³/h","8 m³/h","33.3 m³/h"],0,"Trips per hour = 50 / 24 = 2.083.\nOutput = 2.083 x 8 = 16.7 m³/h."),
+Q("A machine costs ₹12,00,000, has a salvage value of ₹2,00,000 and a life of 10 years. Straight-line depreciation per year is:",["₹80,000","₹1,20,000","₹1,00,000","₹2,00,000"],2,"D = (12,00,000 - 2,00,000) / 10 = ₹1,00,000."),
+Q("A bar (Gantt) chart does NOT show:",["Start dates","Durations","Time scale","Interdependencies between activities"],3,"Bar charts cannot show the logical dependencies between activities. Network methods do."),
+Q("Soil of 100 m³ in bank state has 25% swell. Its loose volume is:",["75 m³","100 m³","125 m³","150 m³"],2,"Loose volume = 100 x (1 + 0.25) = 125 m³.")],
+geotechnical:[
+Q("A soil has G = 2.65 and e = 0.6. Its dry unit weight is nearly:",["16.2 kN/m³","17.5 kN/m³","18.4 kN/m³","15.0 kN/m³"],0,"γd = G γw / (1 + e) = 2.65 x 9.81 / 1.6 = 16.2 kN/m³."),
+Q("A saturated soil has w = 20% and G = 2.7. Its void ratio is:",["0.27","0.54","0.74","1.35"],1,"For S = 1: e = w G = 0.20 x 2.7 = 0.54."),
+Q("LL = 50%, PL = 30% and natural water content = 40%. The liquidity index is:",["0.2","0.5","1.0","2.0"],1,"PI = 50 - 30 = 20.\nLI = (40 - 30) / 20 = 0.5."),
+Q("k = 2 x 10⁻⁴ m/s, hydraulic gradient = 0.5 and flow area = 2 m². The discharge is:",["1 x 10⁻⁴ m³/s","2 x 10⁻⁴ m³/s","4 x 10⁻⁴ m³/s","1 x 10⁻³ m³/s"],1,"Q = k i A = 2 x 10⁻⁴ x 0.5 x 2 = 2 x 10⁻⁴ m³/s."),
+Q("For a strip footing on clay (φ = 0, c = 40 kPa), Terzaghi's ultimate bearing capacity (Nc = 5.7) is:",["120 kPa","228 kPa","240 kPa","400 kPa"],1,"qu = c Nc = 40 x 5.7 = 228 kPa."),
+Q("A clay layer takes 2 years for 50% consolidation. If the drainage path doubles, the time becomes:",["4 years","8 years","16 years","2 years"],1,"t ∝ H², so t becomes 4 times = 8 years."),
+Q("Rankine's active earth pressure coefficient for φ = 30° is:",["3","1/2","1/3","2/3"],2,"Ka = (1 - sin 30°) / (1 + sin 30°) = 0.5 / 1.5 = 1/3."),
+Q("Soil compacted on the dry side of OMC has a structure that is:",["Dispersed","Flocculated","Honeycombed","Saturated"],1,"On the dry side, particles stay flocculated. On the wet side they become dispersed.")],
+"building-materials":[
+Q("In the Vicat test for standard consistency, the plunger stops at what distance from the bottom of the mould?",["0 to 2 mm","5 to 7 mm","10 to 12 mm","33 to 35 mm"],1,"Standard consistency is the water content at which the plunger stops 5 to 7 mm from the bottom."),
+Q("The compaction factor test is mainly used for concrete of:",["Very high workability","Low to medium workability","Flowing concrete","Very dry mixes only"],1,"It suits low to medium workability, where the slump test is less sensitive."),
+Q("The characteristic strength of M25 concrete is based on:",["A 150 mm cube at 7 days","A 100 mm cube at 28 days","A 150 mm cube at 28 days","A 150 x 300 mm cylinder at 28 days"],2,"M25 means 25 N/mm² characteristic strength on 150 mm cubes at 28 days."),
+Q("Water absorption of first-class bricks after 24 hours should not exceed:",["10%","15%","20%","25%"],2,"First-class bricks absorb not more than 20% of their dry weight."),
+Q("The nominal size of a modular brick is:",["190 x 90 x 90 mm","200 x 100 x 100 mm","230 x 110 x 70 mm","225 x 112 x 75 mm"],1,"The nominal modular size including mortar is 200 x 100 x 100 mm. The actual size is 190 x 90 x 90 mm."),
+Q("The number of nominal modular bricks in 1 m³ of masonry is:",["400","600","750","500"],3,"1 / (0.2 x 0.1 x 0.1) = 500 bricks."),
+Q("Quick lime is chemically:",["Ca(OH)₂","CaCO₃","CaO","CaSO₄"],2,"Quick lime is calcium oxide. Slaking with water gives hydrated lime, Ca(OH)₂."),
+Q("The method that seasons timber most quickly and uniformly is:",["Air seasoning","Water seasoning","Kiln seasoning","Chemical seasoning"],2,"Kiln seasoning gives controlled, rapid and uniform drying.")],
+railway:[
+Q("For a 13 m BG rail, the number of sleepers per rail by the M + 7 rule is:",["13","18","20","25"],2,"M = 13, so N = M + 7 = 20 sleepers."),
+Q("Creep of rails means:",["Lateral movement of track","Longitudinal movement of rails","Vertical settlement of track","Bending of rails"],1,"Creep is the gradual longitudinal movement of rails, generally in the direction of dominant traffic."),
+Q("The maximum cant permitted on Indian broad gauge is:",["75 mm","100 mm","165 mm","185 mm"],2,"IR limits the maximum cant on BG to 165 mm."),
+Q("The maximum degree of curve permitted on Indian broad gauge is nearly:",["4°","6°","10°","16°"],2,"The limit is about 10°, a radius of roughly 175 m."),
+Q("Equilibrium cant for BG (G = 1750 mm), V = 60 km/h and R = 400 m is:",["62 mm","93 mm","124 mm","186 mm"],2,"e = G V² / (127 R) = 1750 x 3600 / (127 x 400) = 124 mm."),
+Q("A rail section commonly used on Indian BG main lines is:",["25 kg/m","30 kg/m","52 kg/m","75 kg/m"],2,"52 kg/m and 60 kg/m sections are standard for BG main lines."),
+Q("In a '1 in 12' crossing, the number 12 is the:",["Radius of lead curve","Cotangent of the crossing angle","Length of switch in metres","Heel divergence in mm"],1,"Crossing number N = cot α, so 1 in 12 means cot α = 12."),
+Q("The main function of ballast is to:",["Hold rails to gauge","Prevent creep only","Distribute sleeper load to the formation and provide drainage","Insulate the track electrically"],2,"Ballast spreads the load uniformly to the formation, drains water and holds the sleepers in position.")]
+};
