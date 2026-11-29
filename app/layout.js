@@ -1,8 +1,22 @@
 import "./globals.css";
-import { Bricolage_Grotesque, IBM_Plex_Sans } from "next/font/google";
-const head = Bricolage_Grotesque({ subsets:["latin"], variable:"--head" });
-const body = IBM_Plex_Sans({ subsets:["latin"], weight:["400","500","600"], variable:"--body" });
-export const metadata = { title:"Civil PYQ Practice", description:"Topic-wise civil engineering objective questions with worked solutions" };
+
+export const metadata = {
+  title: "Civil PYQ Practice",
+  description: "Topic-wise civil engineering objective questions with worked solutions",
+};
+
 export default function RootLayout({ children }) {
-  return <html lang="en"><body className={`${head.variable} ${body.variable}`}>{children}</body></html>;
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
+    </html>
+  );
 }

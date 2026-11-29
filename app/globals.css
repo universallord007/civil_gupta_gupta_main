@@ -1,4 +1,4 @@
-:root{--ink:#14213D;--mute:#5B6678;--line:#CBD5DF;--paper:#F2F6F9;--card:#fff;--acc:#E85D04;--ok:#1F8A70;--bad:#C0392B}
+:root{--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--ink:#14213D;--mute:#5B6678;--line:#CBD5DF;--paper:#F2F6F9;--card:#fff;--acc:#E85D04;--ok:#1F8A70;--bad:#C0392B}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font-family:var(--body),system-ui,sans-serif;background-color:var(--paper);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0;background:rgba(242,246,249,.82);z-index:-1}
